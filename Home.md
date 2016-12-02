@@ -5,9 +5,9 @@ Here's the list of types and their identification:
 
 Type     | Identification | Example
 ---------|----------------|------------------------------------
-Log      | -              | - Simple log entry
-Info     | i              | i Some Information
-Bookmark | >              | > http://github.com/rynr/omniscient
-Snippet  | $              | $ print "Hello world"
-Todo     | []             | [] Clean up
-Done     | [x]            | [x] Clean up
+Log      | `-`            | `- Simple log entry`
+Info     | `i`            | `i Some Information`
+Bookmark | `>`            | `> http://github.com/rynr/omniscient`
+Snippet  | `$`            | `$ print "Hello world"`
+Todo     | `[]`           | `[] Clean up`
+Done     | `[x]`          | `[x] Clean up`
